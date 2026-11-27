@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://alyosrae.github.io/emergency-pest-control-and-cleaning-uae-2/sitemap.xml
